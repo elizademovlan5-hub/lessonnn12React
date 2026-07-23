@@ -1,13 +1,154 @@
-body {
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  background: #f2f2f2;
+}
+
+.container {
+  width: 90%;
+  margin: 20px auto;
+}
+
+.header {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.header p {
+  margin-top: 10px;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+.movie-list {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 8px rgba(0,0,0,.15);
+}
+
+.movie-image {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.movie-card p {
+  margin: 8px 0;
+}
+
+.movie-card button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.movie-card button:hover {
+  background: #0b5ed7;
+}
+
+.right {
+  flex: 1;
+}
+
+.ticket-cart,
+.promo-code,
+.order-summary {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,.15);
+}
+
+.ticket-item {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.ticket-item:last-child {
+  border-bottom: none;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.buttons button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background: crimson;
+  color: white;
+  border: none;
+}
+
+.clear-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.promo-code input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.promo-code button,
+.order-summary button {
+  width: 100%;
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.order-summary p,
+.order-summary h3 {
+  margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .movie-list {
+    grid-template-columns: 1fr;
+  }
 }

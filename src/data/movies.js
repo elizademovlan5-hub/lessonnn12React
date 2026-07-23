@@ -1,0 +1,58 @@
+const movies = [
+  {
+    id: 1,
+    title: "Interstellar",
+    genre: "Science Fiction",
+    duration: 169,
+    price: 12,
+    ageLimit: 12,
+    image: "🚀",
+  },
+  {
+    id: 2,
+    title: "Avatar",
+    genre: "Fantasy",
+    duration: 162,
+    price: 10,
+    ageLimit: 12,
+    image: "🌍",
+  },
+  {
+    id: 3,
+    title: "Titanic",
+    genre: "Romance",
+    duration: 194,
+    price: 9,
+    ageLimit: 12,
+    image: "🚢",
+  },
+  {
+    id: 4,
+    title: "Joker",
+    genre: "Drama",
+    duration: 122,
+    price: 11,
+    ageLimit: 16,
+    image: "🃏",
+  },
+  {
+    id: 5,
+    title: "The Batman",
+    genre: "Action",
+    duration: 176,
+    price: 13,
+    ageLimit: 16,
+    image: "🦇",
+  },
+  {
+    id: 6,
+    title: "Frozen",
+    genre: "Animation",
+    duration: 102,
+    price: 8,
+    ageLimit: 6,
+    image: "❄️",
+  },
+];
+
+export default movies;
